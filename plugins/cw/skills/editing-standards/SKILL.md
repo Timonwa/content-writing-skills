@@ -17,7 +17,7 @@ In content the voice is part of what the reader came for. A first-person story, 
 Before editing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -25,7 +25,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for before editing anything beyond facts and typos, say what you assumed, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -40,7 +40,7 @@ Read the answers from the topic's `brief.md`, then `profile.md`'s Defaults, then
 
 ## Before editing
 
-- **Work in the topic folder.** A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder. Edit the format files the brief lists — `blog.md`, `newsletter.md`, `social.md` — take the job from its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), and check claims against its `sources.md`. A full copy in `copies.md` is `blog.md` itself, so it isn't edited separately; its opening excerpt is, when the opening changes. In a chat app, the topic's files are named `<topic folder>--<file>`. If "Held by" in `brief.md` names someone else and the status isn't `paused`, leave it and say so; otherwise set Held by and the date, and when you stop, set each format's status and clear Held by.
+- **Work in the topic folder.** A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder. Edit the format files the brief lists — `blog.md`, `newsletter.md`, `social.md` — take the job from its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), and check claims against its `sources.md`. A full copy in `copies.md` is `blog.md` itself, so it isn't edited separately; its opening excerpt is, when the opening changes. In an AI chat app, the topic's files are named `<topic folder>--<file>`. If "Held by" in `brief.md` names someone else and the status isn't `paused`, leave it and say so; otherwise set Held by and the date, and when you stop, set each format's status and clear Held by.
 - **Establish the piece's job** — what it is, who it's for, and what the reader should do, understand or decide afterwards. You can't judge whether a paragraph belongs without knowing what the piece is trying to be.
 - **Edit to the guide, not your instincts.** For anything neither the guide nor the author settles, infer the convention from the piece itself and say what you inferred.
 - **Note what you can verify and what you can't** — which claims you checked against a real source, and which you're taking on trust.

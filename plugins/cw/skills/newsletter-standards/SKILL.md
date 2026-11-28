@@ -15,7 +15,7 @@ Email also carries obligations a blog post doesn't. Someone handed over their in
 Before writing or reviewing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Who it's for, what the newsletter promised and how it reads come from that guide, never from this skill. An issue and a blog post from the same publication read as the same person.
@@ -24,7 +24,7 @@ Who it's for, what the newsletter promised and how it reads come from that guide
 - Where there's no guide, ask who the reader is and what the newsletter is for, and offer to build one with `style-guide`.
 - Where a field is blank, ask and record the answer in the guide.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 Four fields decide the issue before a word is written:
 
@@ -61,7 +61,7 @@ An issue is one of the things a topic can become. Each topic has its own folder 
 - **Write only the issue.** Fill `newsletter.md` and no other format's file; each has its own skill. Where the table has no Newsletter issue row, say so and ask whether to add one.
 - **`newsletter.md` follows the [template](../style-guide/references/publication-template/topics/_template/newsletter.md)**: front matter, then the body. Every field stays present, left `""` until it's known: `subject`, `preview_text`, `send_date`, `audience` (the list or segment), `cover_image`, `cover_alt`, and `web_url`, blank until it's sent. Subject and preview-text lengths are in [The shape of an issue](#the-shape-of-an-issue).
 - **Sources go in `sources.md`**, by its [template](../style-guide/references/publication-template/topics/_template/sources.md); images in `images/`.
-- **In a chat app**, name the files `<topic folder>--<file>` (`2026-12-grocery-budget--newsletter.md`) and hand back only that topic's files and the line to add or change in `calendar.md`.
+- **In an AI chat app**, name the files `<topic folder>--<file>` (`2026-12-grocery-budget--newsletter.md`) and hand back only that topic's files and the line to add or change in `calendar.md`.
 
 ## What earns a place
 

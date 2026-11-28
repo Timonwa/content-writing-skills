@@ -13,7 +13,7 @@ A plan decides which topics get written, what each becomes, in what order, and w
 Before planning, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — piece types, cadence, the topics it never covers — the guide wins.
 - Where there's no guide, ask who the reader is and what the publication is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -143,7 +143,7 @@ The folder starts with `brief.md`:
 - **Read-only checks don't claim.** A review, an AI check, a style check, an SEO check or a performance review that writes only its own file in `reports/` runs while someone holds the topic and never sets Held by; only a skill that edits the format files claims.
 - **Starting another topic** never touches the paused one's folder — the new topic gets its own folder and its own line.
 
-In a chat app, a project's files can't hold folders: name a topic's files `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`), keep the publication's own files — `profile.md`, `writing-guide.md`, `calendar.md` — under their names, name a series' files `series-<series-slug>--<file>` (`series-bread-basics--brief.md`), and hand back only that topic's files and, for `calendar.md`, only the line to add or change.
+In an AI chat app, a project's files can't hold folders: name a topic's files `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`), keep the publication's own files — `profile.md`, `writing-guide.md`, `calendar.md` — under their names, name a series' files `series-<series-slug>--<file>` (`series-bread-basics--brief.md`), and hand back only that topic's files and, for `calendar.md`, only the line to add or change.
 
 ## Review the plan
 
@@ -163,7 +163,7 @@ In a chat app, a project's files can't hold folders: name a topic's files `<topi
 - [ ] `calendar.md` has one line per topic, in its section and order, and no other topic's line was rewritten.
 - [ ] Each briefed topic has its own folder with `brief.md` — status and who holds it at the top, and a row with a date and destination for every format it becomes.
 - [ ] Only what the profile and the brief didn't already answer was asked, and the answers are in the brief.
-- [ ] In a chat app, only the topic's files and its `calendar.md` line are handed back.
+- [ ] In an AI chat app, only the topic's files and its `calendar.md` line are handed back.
 
 ## Boundaries
 

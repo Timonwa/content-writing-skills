@@ -13,7 +13,7 @@ A cover does two jobs. On the page it tells the reader they've arrived at the pi
 Before applying this skill, find the publication's `profile.md`, `writing-guide.md` and `brand.md`, and the sample covers and logo files in its `examples/`, and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Its cover template, colours, fonts, logo rules and image style come from `brand.md`, and its image policy from the writing guide, never from this skill.
@@ -22,7 +22,7 @@ Its cover template, colours, fonts, logo rules and image style come from `brand.
 - Where there's no `brand.md`, use the defaults below and offer to record the choices in one with `style-guide`.
 - Where there's no guide at all, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -104,7 +104,7 @@ Change the image before the piece is first shared: every platform keeps the card
 
 ## Where the files go
 
-- **Save the cover, the share card and their source files in the topic's `images/`** (`topics/<yyyy-mm>-<slug>/images/`), named for which is which (`cover.jpg`, `share-card.png`). In a chat app, hand them back named `<topic folder>--cover.jpg`. Saving into `images/` needs no claim.
+- **Save the cover, the share card and their source files in the topic's `images/`** (`topics/<yyyy-mm>-<slug>/images/`), named for which is which (`cover.jpg`, `share-card.png`). In an AI chat app, hand them back named `<topic folder>--cover.jpg`. Saving into `images/` needs no claim.
 - **Fill the cover fields** in the format file's front matter — `blog.md` by its [template](../style-guide/references/publication-template/topics/_template/blog.md), `newsletter.md` by [its template](../style-guide/references/publication-template/topics/_template/newsletter.md): `cover_image` is the file in `images/` (`images/cover.jpg`) or a hosted URL, and `cover_alt` the alt text (Alt text). Both fields are always present, left `""` until known; a piece with no cover keeps them blank.
 - **Claim the topic before filling them**, since that edits a format file. Read `brief.md`: if **Held by** names someone else and the status isn't `paused`, leave it and say so. Otherwise set **Held by** and the date, leave the format rows' statuses as they are, and clear **Held by** when you stop.
 

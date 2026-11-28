@@ -20,7 +20,7 @@ A publication — a blog, a newsletter, or both under one name — answers to th
 Building the guide starts by finding what already exists: the publication's `writing-guide.md`, `profile.md`, `brand.md` and anything in its `sources/` and `examples/`:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 The voice, terminology and reader the guide records come from the owner, the existing guide and the published work, never from this skill.
@@ -28,7 +28,7 @@ The voice, terminology and reader the guide records come from the owner, the exi
 - Where an existing guide or source settles something, the new guide keeps it and says where it came from.
 - Where nothing exists, start by asking who the reader is and what the publication is for.
 
-Saving the guide: in a codebase, write the files to the publication's folder; in a chat app, give the user the files to add to the project. Never write inside the installed skills' folder.
+Saving the guide: in a codebase, write the files to the publication's folder; in an AI chat app, give the user the files to add to the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -172,7 +172,7 @@ publications/
 - **`media-kit.md` is what a sponsor email cites** — who reads the publication, its numbers with the date each was measured and where it came from, and where a sponsor can appear; `pitching` reads it and links it. `brand.md` is logos and colours; `media-kit.md` never repeats the brand.
 - **`series/<series-slug>/brief.md` plans a series** — its name, reader, what it covers and leaves out, cadence, and one row per part. Material every part shares sits beside it in the series folder. Each part is its own topic whose brief names the series and the part.
 
-In a chat app, a project's files can't hold folders, so a topic's files are named `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`). The publication's own files keep their names — `profile.md`, `writing-guide.md`, `brand.md`, `media-kit.md`, `calendar.md`, a series' files as `series-<series-slug>--<file>`, and the sources, sample covers and logo files beside them — and for `calendar.md` the agent hands back only the line to add or change.
+In an AI chat app, a project's files can't hold folders, so a topic's files are named `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`). The publication's own files keep their names — `profile.md`, `writing-guide.md`, `brand.md`, `media-kit.md`, `calendar.md`, a series' files as `series-<series-slug>--<file>`, and the sources, sample covers and logo files beside them — and for `calendar.md` the agent hands back only the line to add or change.
 
 Start from the blanks in [references/publication-template/](references/publication-template/) — [calendar.md](references/publication-template/calendar.md), [media-kit.md](references/publication-template/media-kit.md), a series from [series/\_template/](references/publication-template/series/_template/), a topic from [topics/\_template/](references/publication-template/topics/_template/) — and fill copies, never the templates themselves. A field not yet known stays in the file, blank; it's never removed.
 

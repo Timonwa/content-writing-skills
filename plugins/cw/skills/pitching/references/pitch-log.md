@@ -1,6 +1,6 @@
 # Pitch log
 
-The template for `pitch-log.md`, kept at the root of the publications folder beside the publications themselves, one log for every pitch and proposal — sent and received, every kind, sponsors included (in a chat app, a file in the project with the same name). Copy the block below; keep every column and leave a cell empty until it's known. Add a row for each pitch or proposal and update it as the thread moves; change only your own rows.
+The template for `pitch-log.md`, kept at the root of the publications folder beside the publications themselves, one log for every pitch and proposal — sent and received, every kind, sponsors included (in an AI chat app, a file in the project with the same name). Copy the block below; keep every column and leave a cell empty until it's known. Add a row for each pitch or proposal and update it as the thread moves; change only your own rows.
 
 ```markdown
 # Pitch log

@@ -1,6 +1,6 @@
 # Interview notes
 
-The notes file for one interview, saved as `interviews/<yyyy-mm-dd>-<name>.md` in the topic's folder (`interviews/2026-12-03-ada-okafor.md`), the date being the day of the interview and the name the person's, in lowercase with hyphens. In a chat app, the file is `<topic folder>--interview-<yyyy-mm-dd>-<name>.md`. Copy the block below; keep every field and leave a cell empty until it's known. A case study adds the fields in [case-study.md](case-study.md#before-publishing) under the consent table.
+The notes file for one interview, saved as `interviews/<yyyy-mm-dd>-<name>.md` in the topic's folder (`interviews/2026-12-03-ada-okafor.md`), the date being the day of the interview and the name the person's, in lowercase with hyphens. In an AI chat app, the file is `<topic folder>--interview-<yyyy-mm-dd>-<name>.md`. Copy the block below; keep every field and leave a cell empty until it's known. A case study adds the fields in [case-study.md](case-study.md#before-publishing) under the consent table.
 
 ```markdown
 # Interview — <person's name>

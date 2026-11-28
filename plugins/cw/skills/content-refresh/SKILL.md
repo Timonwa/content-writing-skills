@@ -13,7 +13,7 @@ A published piece keeps making claims after the day it ships: prices change, ver
 Before refreshing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — how update notes are worded, where corrections sit, whether old issues are ever edited — the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -36,7 +36,7 @@ Read the answers from the topic's `brief.md`, then `profile.md`'s Defaults, then
 
 ## The topic folder
 
-A refresh works in the topic's own folder, `topics/<yyyy-mm>-<slug>/` in the publication's folder; in a chat app, its files are named `<topic folder>--<file>`. The file shapes are the templates in [`topics/_template/`](../style-guide/references/publication-template/topics/_template/).
+A refresh works in the topic's own folder, `topics/<yyyy-mm>-<slug>/` in the publication's folder; in an AI chat app, its files are named `<topic folder>--<file>`. The file shapes are the templates in [`topics/_template/`](../style-guide/references/publication-template/topics/_template/).
 
 - **Claim it first.** Read `brief.md`. If "Held by" names someone else and the status isn't `paused`, leave it and say so. Otherwise set Held by and the date, and move the status of each format being refreshed, and the topic's own, from `published` to `drafting`.
 - **Edit the format files** — `blog.md`, and `newsletter.md` for the issue's web version — recheck claims against `sources.md`, update each source's Checked date and each claim's status, and put new screenshots in `images/`.

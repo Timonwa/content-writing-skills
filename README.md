@@ -90,7 +90,7 @@ publications/
 - For a folder outside the repo, add the same line to your agent's personal instructions file.
 - If nothing names a folder, the skills look for `publications/`, then ask.
 
-**In a chat app:**
+**In an AI chat app:**
 
 - Make one project per publication. Add its files, your logo, sample covers and any style guide you already have.
 - Chat-app projects can't hold folders, so a topic's files are named `<topic folder>--<file>`, such as `2026-12-sourdough-starter--blog.md`.

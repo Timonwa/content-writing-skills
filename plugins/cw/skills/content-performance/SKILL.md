@@ -21,7 +21,7 @@ Turn exported analytics into a ranked list of what to fix. **This reads data and
 Before analysing anything, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 What the publication is for and what success looks like come from that profile, never from this skill.
@@ -30,7 +30,7 @@ What the publication is for and what success looks like come from that profile, 
 - Where there's no profile, ask who the reader is and what the publication is for, and offer to build one with `style-guide`.
 - Where success is blank, ask before producing a ranked list, record the answer in the report, and offer to add it to `profile.md`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 Traffic is rarely the goal; it's a proxy for one. A publication that exists to sell a cookbook is failing at 100,000 readers who never buy it and succeeding at 500 who do. One that exists to attract work is measured in enquiries. One that exists because its author likes writing has no performance problem at all, and an honest report says so rather than inventing one.
 
@@ -113,7 +113,7 @@ Where the export carries none of these, say the question can't be answered from 
 
 - **Tie each page to its topic folder** — the topic whose `blog.md` has that `published_url`, or whose line in `calendar.md` links it — so a refresh or a rewrite starts in the right folder.
 
-Write the report to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (ask before overwriting) in the template in [references/output-format.md](references/output-format.md), and summarise the top findings in the chat. In a chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`.
+Write the report to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (ask before overwriting) in the template in [references/output-format.md](references/output-format.md), and summarise the top findings in the chat. In an AI chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`.
 
 ## Never
 

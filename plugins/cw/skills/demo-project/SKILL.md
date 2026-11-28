@@ -14,7 +14,7 @@ The repository a reader clones to follow a tutorial or run an article's code. It
 Before applying this skill, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -22,7 +22,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for before writing, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -42,7 +42,7 @@ The repo is one of the things a topic can become: the brief's **What this topic 
 
 - **Claim it first.** Read [`brief.md`](../style-guide/references/publication-template/topics/_template/brief.md): if **Held by** names someone else and the status isn't `paused`, leave it and say so. Otherwise set **Held by** and the date, and clear it when you stop. Where the table has no Demo project row, say so and ask whether to add one.
 - **Fill only the Demo project row**: the repository in Where it goes, its status, and in Link the repo and the tag the piece is written against, so whoever picks the topic up next finds it. The topic's line in `calendar.md` changes only if the row's status changes the topic's.
-- **In a chat app**, the brief is `<topic folder>--brief.md`; hand back only its changed Demo project row.
+- **In an AI chat app**, the brief is `<topic folder>--brief.md`; hand back only its changed Demo project row.
 
 ## Resolve the owner first
 

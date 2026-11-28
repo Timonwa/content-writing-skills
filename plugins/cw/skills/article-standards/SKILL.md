@@ -13,7 +13,7 @@ A published piece has to earn attention that documentation gets for free. Someon
 Before writing or reviewing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Who the publication is for, why it exists, how it sounds and what its pieces are called come from that guide, never from this skill.
@@ -22,7 +22,7 @@ Who the publication is for, why it exists, how it sounds and what its pieces are
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 - Where a field is blank, ask and record the answer in the guide.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 **Read `profile.md` to check the piece fits the publication.** It says who the publication is for and what it's for — the job the publication does for readers, the job it does for its owner, the one action a piece should produce, what the audience already knows, who it's explicitly not for, and the disclosures it makes. A piece serving no stated purpose is the one to cut.
 
@@ -59,7 +59,7 @@ Each topic has its own folder in the publication's `topics/` (`topics/2026-12-be
   - The body doesn't repeat the title as an H1; the platform renders it.
 - **Every claim's source goes in `sources.md`**, by its [template](../style-guide/references/publication-template/topics/_template/sources.md).
 - **When stopping**, set the status — `paused`, or `in review` — and clear **Held by**. Resuming starts with `brief.md`, then `blog.md` and `sources.md`.
-- **In a chat app**, name the files `<topic folder>--<file>` (`2026-12-beginner-strength-plan--blog.md`) and hand back only that topic's files and the line to add or change in `calendar.md`.
+- **In an AI chat app**, name the files `<topic folder>--<file>` (`2026-12-beginner-strength-plan--blog.md`) and hand back only that topic's files and the line to add or change in `calendar.md`.
 
 ## Does this piece deserve to exist
 

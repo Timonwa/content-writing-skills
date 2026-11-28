@@ -1,6 +1,6 @@
 # SEO check output format
 
-Write to the topic's `reports/seo.md` (`topics/<yyyy-mm>-<slug>/reports/seo.md`), creating the folder if it doesn't exist, and summarise the findings in chat. In a chat app, hand it back as `<topic folder>--seo.md`. Tell the user the path when you're done. Each run overwrites the file and reports the current state only.
+Write to the topic's `reports/seo.md` (`topics/<yyyy-mm>-<slug>/reports/seo.md`), creating the folder if it doesn't exist, and summarise the findings in chat. In an AI chat app, hand it back as `<topic folder>--seo.md`. Tell the user the path when you're done. Each run overwrites the file and reports the current state only.
 
 Every field in the header is always present; one that doesn't apply says so rather than being removed.
 

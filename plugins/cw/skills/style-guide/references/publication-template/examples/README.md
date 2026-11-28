@@ -14,4 +14,4 @@ Give each file one line in the list below saying why it's here and what it's typ
 | ---- | ------------- | -------------------- |
 |      |               | _yes · no — and why_ |
 
-In a chat app, upload these files to the project's files beside `profile.md`, `writing-guide.md` and `brand.md`, and keep this list with them.
+In an AI chat app such as Claude's web app, upload these files to the project's files beside `profile.md`, `writing-guide.md` and `brand.md`, and keep this list with them.

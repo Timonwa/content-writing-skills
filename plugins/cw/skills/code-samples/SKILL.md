@@ -15,14 +15,14 @@ A sample is also the most perishable content in any piece — a docs page or a p
 Before applying this skill, find the guide the writing answers to and read it — the publication's `profile.md` and `writing-guide.md`:
 
 - **In a codebase:** what the project's `AGENTS.md` names (a publication's folder), or, for a guide kept outside the repo, what the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build a guide with `style-guide`.
-- When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project.
+- When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project.
 - The rules below apply to code in a docs page and in a published tutorial; [Code in a tutorial](#code-in-a-tutorial) adds what a build-along needs.
 
 ## Ask first

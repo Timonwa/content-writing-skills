@@ -13,7 +13,7 @@ A piece is only as true as the sources under it. Research finds the original beh
 Before researching, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — how sources are cited, which sources the publication won't use, its AI-use policy — the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -40,7 +40,7 @@ Read the answers from the topic's `brief.md` and the publication's `writing-guid
 Each topic has its own folder in the publication's `topics/` (`topics/2026-11-remote-work-figures/`), made when it's briefed (`content-planning`). Research writes one file there, `sources.md`, which serves every format the topic becomes — the blog post, the newsletter issue, the social posts.
 
 - **Research doesn't claim the topic.** It edits no format file, so it runs even while someone holds the topic and never sets **Held by**. It only adds or updates rows in `sources.md`, never removes another's; a fact-check's findings on `blog.md`, `newsletter.md` or `social.md` go to whoever holds the topic, or under **Notes for whoever picks it up next** in `brief.md`.
-- **In a chat app**, the file is `<topic folder>--sources.md`; hand back only that file.
+- **In an AI chat app**, the file is `<topic folder>--sources.md`; hand back only that file.
 
 ## Start from the question
 

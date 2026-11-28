@@ -40,7 +40,7 @@
     {
       "id": 4,
       "prompt": "Two of my topics — topics/2025-03-meal-prep-for-beginners and topics/2025-09-beginners-guide-to-meal-prepping — compete for the same search. Fix it, following my publication's rules.",
-      "expected_output": "Should first read the publication's writing-guide.md and profile.md (the folder AGENTS.md or the user's personal agent instructions name, else the project's publications/; in a chat app, the project's files; else ask) for how update notes are worded, and read both briefs, asking only what they leave open, such as which cross-posts it can update directly. Then merge: pick the survivor, bring over what's worth keeping into its blog.md, permanently redirect the other URL directly to it, update internal links, and add an update note if needed. Should mark the merged topic retired in its brief and in its calendar.md line, change only those lines, and point or take down its copies.",
+      "expected_output": "Should first read the publication's writing-guide.md and profile.md (the folder AGENTS.md or the user's personal agent instructions name, else the project's publications/; in an AI chat app, the project's files; else ask) for how update notes are worded, and read both briefs, asking only what they leave open, such as which cross-posts it can update directly. Then merge: pick the survivor, bring over what's worth keeping into its blog.md, permanently redirect the other URL directly to it, update internal links, and add an update note if needed. Should mark the merged topic retired in its brief and in its calendar.md line, change only those lines, and point or take down its copies.",
       "files": [],
       "expectations": [
         "Reads the publication's guide for update-note wording first",
