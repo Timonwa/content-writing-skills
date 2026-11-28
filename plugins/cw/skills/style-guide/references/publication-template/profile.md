@@ -2,7 +2,7 @@
 
 **Who this publication is, who it's for, and what it's trying to do.** Not how to write it — that's [writing-guide.md](writing-guide.md).
 
-Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing.
+Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
 ## The publication
 

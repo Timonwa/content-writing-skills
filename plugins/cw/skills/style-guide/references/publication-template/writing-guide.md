@@ -4,7 +4,7 @@
 
 One guide covers every channel. A blog post and a newsletter issue from the same publication should read as one person — only logistics differ, and those live in the profile.
 
-Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing.
+Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
 **If you already have a guide of your own**, put it in `sources/` and fill this in from it rather than replacing it. Where your guide fixes exact wording, copy the wording; where it's silent, leave the field blank.
 

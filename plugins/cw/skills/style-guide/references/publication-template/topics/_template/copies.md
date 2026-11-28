@@ -2,7 +2,7 @@
 
 Only copies on other blogging platforms (Medium, Hashnode, dev.to, Substack posts, LinkedIn articles, X articles and the like); social posts that share the link live in `social.md`. The post itself is never repeated here: a full copy is `blog.md`, and only each platform's settings are recorded.
 
-Italic text is a hint; replace it. Leave anything not known blank; a skill asks about a blank field rather than guessing.
+Italic text is a hint; replace it. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
 | Field          | Answer                                     |
 | -------------- | ------------------------------------------ |

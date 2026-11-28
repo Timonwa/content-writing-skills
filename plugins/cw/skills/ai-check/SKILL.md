@@ -95,7 +95,7 @@ Read the answers from the request, the arguments, the topic's `brief.md` and the
 
 ### Report
 
-Write the report from the template in [references/output-format.md](references/output-format.md), every field filled or left blank, never removed, and summarise the findings in chat:
+Write the report from the template in [references/output-format.md](references/output-format.md), every field filled, or marked Not applicable where it doesn't apply, never removed, and summarise the findings in chat:
 
 - **Content:** the topic's `reports/ai-check.md`, one report covering every format file checked. In an AI chat app, hand it back as `<topic folder>--ai-check.md`.
 

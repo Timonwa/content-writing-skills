@@ -1,6 +1,6 @@
 # Brief — <working title>
 
-Italic text is a hint; replace it. Leave anything not known blank; a skill asks about a blank field rather than guessing.
+Italic text is a hint; replace it. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
 | Field         | Answer                                                                             |
 | ------------- | ---------------------------------------------------------------------------------- |

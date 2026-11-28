@@ -55,7 +55,7 @@ Read the answers from the publication's existing files, its `sources/`, its publ
 4. **Interview the owner for the rest**, and always for the profile — a writing guide rarely says who the readers are, who the publication is not for, or what success looks like.
 5. **Collect the look.** Ask for an existing brand guide, the logo files, the colours and fonts, and three or four past covers; they go in `examples/`, and `brand.md` records the rules. Where nothing exists, read the colours and fonts off past covers or the site and leave each one blank until the owner confirms it. A brand guide covers the logo and its use, the colour palette, typography and imagery ([Bynder](https://www.bynder.com/en/glossary/brand-guidelines-definition/)); `brand.md` keeps the parts a publication's covers, images and charts need.
 
-**A blank field is a valid answer.** A skill that meets a blank field asks, then writes the answer back. A plausible guess becomes a house rule nobody agreed to.
+**A blank field is a valid answer.** A skill that meets a blank field asks, then writes the answer back. A field answered with nothing — no interviews, no partner, no logo — says None or Not applicable instead of staying blank, because a blank reads as not answered yet. A plausible guess becomes a house rule nobody agreed to.
 
 **Where a source and the published pieces disagree**, record both and flag the conflict. Only the owner knows which is right now — guides drift ahead of practice, and practice drifts away from guides.
 
