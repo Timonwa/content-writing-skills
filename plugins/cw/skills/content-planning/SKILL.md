@@ -132,7 +132,7 @@ The folder starts with `brief.md`:
 
 - **At the top** — Status, Held by (who, or which agent, and since when), Kind, and Series (name and part, or blank).
 - **What this topic becomes** — one row per format: its file, where it goes (for cross-posts, each platform with full copy or opening excerpt), its publish date, its own status, and its link once live. The topic's status is the overall one, `published` once every row is.
-- **The brief** (standard editorial practice) — the reader and the question in their words; the search query and the kind of page that ranks for it; the angle; an outline, the sources to check (`content-research`) and the people to interview (`interviews`); the one action; the internal links in and out, including the cluster it belongs to.
+- **The brief** (standard editorial practice) — the reader and the question in their words; the keywords — one primary, a few secondary and related ones — and the kind of page that ranks for the primary; the angle; an outline, the sources to check (`content-research`) and the people to interview (`interviews`); the one action; the internal links in and out, including the cluster it belongs to.
 
 ## Claiming and pausing a topic
 

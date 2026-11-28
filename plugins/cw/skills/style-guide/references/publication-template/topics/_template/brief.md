@@ -28,16 +28,16 @@ One row per format this topic is published as; remove the rows it doesn't use, a
 
 ## The brief
 
-| Field               | Answer                                              |
-| ------------------- | --------------------------------------------------- |
-| Reader              | _who it's for, and the question in their words_     |
-| Search query        | _the query, and the kind of page that ranks for it_ |
-| Angle               | _what this topic adds that the others don't_        |
-| Outline             |                                                     |
-| Sources to check    | _details go in `sources.md`_                        |
-| People to interview | _notes go in `interviews/`_                         |
-| The one action      | _what the reader should do afterwards_              |
-| Internal links      | _in and out_                                        |
+| Field               | Answer                                                                                                                                |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Reader              | _who it's for, and the question in their words_                                                                                       |
+| Search query        | _the keywords: one primary, a few secondary, and related ones; where each came from; and the kind of page that ranks for the primary_ |
+| Angle               | _what this topic adds that the others don't_                                                                                          |
+| Outline             |                                                                                                                                       |
+| Sources to check    | _details go in `sources.md`_                                                                                                          |
+| People to interview | _notes go in `interviews/`_                                                                                                           |
+| The one action      | _what the reader should do afterwards_                                                                                                |
+| Internal links      | _in and out_                                                                                                                          |
 
 ## Notes for whoever picks it up next
 

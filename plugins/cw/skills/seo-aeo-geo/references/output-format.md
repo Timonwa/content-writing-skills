@@ -9,7 +9,7 @@ Every field in the header is always present; one that doesn't apply says so rath
 
 **Checked:** <topic folder> — <blog.md / newsletter.md's web version> · **Date:** <YYYY-MM-DD> · **Against:** <writing-guide.md path, or "none found">
 
-**Question:** <the reader's question, in their words> · **Search query:** <the query, and the kind of page that ranks> · **Site name added to titles:** <yes, after "<separator>" / no / not sure> · **Mode:** <report only / report and fix>
+**Question:** <the reader's question, in their words> · **Keywords:** <primary; secondary; related, and the kind of page that ranks for the primary> · **Site name added to titles:** <yes, after "<separator>" / no / not sure> · **Mode:** <report only / report and fix>
 
 ## Title, description and slug
 

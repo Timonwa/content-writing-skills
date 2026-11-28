@@ -80,6 +80,8 @@ Work through whichever the data supports, with thresholds stated so a re-run rea
 
 - **"Low CTR"** means below the site's own median CTR for pages at the same position. An outside curve helps as a sanity check: around 26% for position 1 in one 2025 study, lower again when an AI Overview shows ([Advanced Web Ranking](https://www.advancedwebranking.com/seo/organic-ctr)).
 - **"Real impressions"** means past a minimum count the report states up front and applies to every finding (common practice), so one-off queries don't drive rewrites.
+- **A page's age.** Don't judge a page in its first four weeks; positions take about three months to settle. A refreshed page compares the 28 days after the refresh with the 28 days before (common practice).
+- **Against the brief's keywords.** Where a page's topic brief records keywords in its **Search query** field, report the primary's and each secondary's impressions and position, and list the queries the page gets that the brief doesn't name: candidates for a heading, an FAQ question or the brief.
 - **"A long window"** for thin pages is 6–12 months, and any decay claim compares a period with the same period a year earlier, so seasonality isn't read as decline (common practice).
 
 | Finding                     | The signal                                                    | The fix                                                           |
