@@ -2,21 +2,21 @@
 
 Italic text is a hint; replace it. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
-| Field         | Answer                                                                             |
-| ------------- | ---------------------------------------------------------------------------------- |
-| Status        | _idea · briefed · drafting · in review · scheduled · published · paused · retired_ |
-| Held by       | _who or which agent, and since when — blank when nobody is_                        |
-| Kind          | _article, tutorial, essay, feature, roundup…_                                      |
-| Series        | _series name and part number, or blank_                                            |
-| Collaboration | _none · writing for them · swap · co-written · guest on ours · sponsored_          |
-| Partner       | _the outlet, partner, co-author, guest or brand — and a swap's other topic folder_ |
-| Disclosure    | _the label it carries and where, or blank_                                         |
+| Field         | Answer                                                                                    |
+| ------------- | ----------------------------------------------------------------------------------------- |
+| Status        | _idea · briefed · drafting · in review · scheduled · published · done · paused · retired_ |
+| Held by       | _who or which agent, and since when — blank when nobody is_                               |
+| Kind          | _article, tutorial, essay, feature, roundup…_                                             |
+| Series        | _series name and part number, or blank_                                                   |
+| Collaboration | _none · writing for them · swap · co-written · guest on ours · sponsored_                 |
+| Partner       | _the outlet, partner, co-author, guest or brand — and a swap's other topic folder_        |
+| Disclosure    | _the label it carries and where, or blank_                                                |
 
 **Before working on this topic:** if Held by names someone else and the status isn't `paused`, leave it and say so. When you start, set Held by and the date. When you stop, set the status and clear Held by. Resuming starts with this file, then the format files and `sources.md`. Whoever edits the format files — the writer or a skill — claims it: a read-only check that writes only its own report runs while someone holds the topic, never sets Held by, and writes only its own file in `reports/`.
 
 ## What this topic becomes
 
-One row per format this topic is published as; remove the rows it doesn't use, add one when a format is added. Each row has its own status; the topic's status above is the overall one, `published` once every row is.
+One row per format this topic is published as; remove the rows it doesn't use, add one when a format is added. Each row has its own status; the topic's status above is the overall one, `published` once every row is, or `done` once every row is for writing for someone else.
 
 | Format           | File            | Where it goes                            | Publish date | Status | Link |
 | ---------------- | --------------- | ---------------------------------------- | ------------ | ------ | ---- |

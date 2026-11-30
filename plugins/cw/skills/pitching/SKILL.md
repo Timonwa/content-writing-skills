@@ -80,6 +80,7 @@ Once a collaboration is agreed, start its topic folder so the writing skills can
 - **Every other kind** is a topic folder in the writer's own publication (for example `topics/2026-12-sourdough-starter/`), its brief's **Collaboration** set to the kind and **Partner** to the partner.
 - **A swap** has two folders in the writer's publication, one per piece, each naming the other under **Partner**. Each half is written in its author's own voice; the writer's half follows their own `writing-guide.md` and only the partner's house rules — length, format, links, the topics they take — recorded in its brief.
 - **Claim the topic** as any skill does: read `brief.md`, and if **Held by** names someone else and the status isn't `paused`, leave it and say so; otherwise set **Held by** and the date, and change only its line in that publication's `calendar.md`. In an AI chat app, name the topic's files `<topic folder>--<file>`.
+- **When the outlet approves the work** you wrote for them, set each format and the topic to `done`, clear **Held by**, and move its line under **Published** in that publication's `calendar.md`. Publishing is theirs. Add a line under the brief's **Notes for whoever picks it up next**: `Payment: not paid yet`, with the invoice number, amount and currency, the date sent and the due date; change it to `paid` with the date when the money arrives.
 
 ## Before handing an email to the writer
 
