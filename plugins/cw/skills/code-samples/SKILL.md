@@ -15,14 +15,14 @@ A sample is also the most perishable content in any piece — a docs page or a p
 Before applying this skill, find the guide the writing answers to and read it — the publication's `profile.md` and `writing-guide.md`:
 
 - **In a codebase:** what the project's `AGENTS.md` names (a publication's folder), or, for a guide kept outside the repo, what the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build a guide with `style-guide`.
-- When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project.
+- When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project.
 - The rules below apply to code in a docs page and in a published tutorial; [Code in a tutorial](#code-in-a-tutorial) adds what a build-along needs.
 
 ## Ask first
@@ -106,6 +106,8 @@ A tutorial or a build-along article doesn't show one sample; it builds a working
 
 - **Start from a stated beginning** — the versions, the starter project or empty folder, and what's installed — so the first block works for someone who has nothing else.
 - **Each step shows the code it adds and says where it goes**: which file, and where in it. A block with no file named leaves the reader guessing whether to replace or add.
+- **Label each block with its file**: the path as a comment on the block's first line, in that language's comment syntax (`// src/app/page.tsx`, `# config/settings.yaml`). The prose still says whether the block replaces the file, replaces a part of it, or adds to it. Terminal commands belong to no file, so they get no label.
+- **Keep each block to 25–30 lines at most, and keep a unit whole.** A function, a tool or a config object goes in one block, even near the limit, rather than being split to look shorter: a split sends the reader back into code they've already pasted to find the right line. Split only past 30 lines, and at a boundary the reader can find, such as the end of a function.
 - **Explain every block** — what it does and why it's there, before or right after it. A reader shouldn't run code nobody explained.
 - **Build up complexity gradually**: the simple version first, then each addition, so every step changes one thing the reader can see work. [Microsoft](https://learn.microsoft.com/en-us/style-guide/developer-content/code-examples) reserves complicated examples for tutorials for exactly this reason — there's room to explain them step by step.
 - **Show the whole file where a reader could lose their place**, and at the end, so anyone who went wrong can compare.
@@ -137,6 +139,7 @@ Each is a yes or no:
 
 ## Boundaries
 
+- **Reports belong to their commands:** a review of a finished piece is `/content-review`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **The rules every piece obeys** — sentences, claims, concrete over vague, formatting, never hard-wrap → `writing-standards` and its house-voice checklist.
 - **Where the sample sits in the piece** — the piece's structure → `article-standards`.
 - **The companion repository itself** — its starter and final branches, pinned versions and README → `demo-project`.

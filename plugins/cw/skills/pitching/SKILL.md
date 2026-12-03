@@ -23,7 +23,7 @@ Five kinds, recorded by these names in the brief and the pitch log:
 Write every email in the voice of the writer's publication, from its `writing-guide.md`; `profile.md` says who its readers are, and `media-kit.md` holds the audience facts a sponsor email cites. Find them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask the writer for them.
 
 The partner's contributor guidelines decide what a pitch to them must contain — the address, the length cap, an outline or a draft, the samples. Follow them exactly where they differ from this skill.
@@ -70,7 +70,7 @@ Common practice; the partner's own guidelines override it.
 - **Confirm what was agreed in one email** once the thread settles it — topic, length, dates, byline and links, edit rounds, and for a sponsor the label the piece carries — asking the partner to reply if anything is wrong. Draw it from the thread; ask the writer only about a point the thread doesn't settle.
 - **Send a guest or a swap partner the writer's [contributor guidelines and a guest brief](references/contributor-guidelines.md)** with the acceptance or the confirmation.
 - **Write a note in the same thread as soon as a date will slip.**
-- **Log every email** in `pitch-log.md` at the root of the publications folder (in a chat app, a file in the project), by the [template](references/pitch-log.md): one row per pitch or proposal, sent or received, with its status and follow-up date updated as the thread moves.
+- **Log every email** in `pitch-log.md` at the root of the publications folder (in an AI chat app, a file in the project), by the [template](references/pitch-log.md): one row per pitch or proposal, sent or received, with its status and follow-up date updated as the thread moves.
 
 ## Where the piece goes
 
@@ -79,7 +79,8 @@ Once a collaboration is agreed, start its topic folder so the writing skills can
 - **Writing for them:** the outlet gets its own publication folder beside the writer's, with a `profile.md` and `writing-guide.md` built from its guidelines (`style-guide`). The piece is a topic folder under it, `topics/<yyyy-mm>-<slug>/`, with a [`brief.md`](../style-guide/references/publication-template/topics/_template/brief.md) holding the agreed scope and dates.
 - **Every other kind** is a topic folder in the writer's own publication (for example `topics/2026-12-sourdough-starter/`), its brief's **Collaboration** set to the kind and **Partner** to the partner.
 - **A swap** has two folders in the writer's publication, one per piece, each naming the other under **Partner**. Each half is written in its author's own voice; the writer's half follows their own `writing-guide.md` and only the partner's house rules — length, format, links, the topics they take — recorded in its brief.
-- **Claim the topic** as any skill does: read `brief.md`, and if **Held by** names someone else and the status isn't `paused`, leave it and say so; otherwise set **Held by** and the date, and change only its line in that publication's `calendar.md`. In a chat app, name the topic's files `<topic folder>--<file>`.
+- **Claim the topic** as any skill does: read `brief.md`, and if **Held by** names someone else and the status isn't `paused`, leave it and say so; otherwise set **Held by** and the date, and change only its line in that publication's `calendar.md`. In an AI chat app, name the topic's files `<topic folder>--<file>`.
+- **When the outlet approves the work** you wrote for them, set each format and the topic to `done`, clear **Held by**, and move its line under **Published** in that publication's `calendar.md`. Publishing is theirs. Add a line under the brief's **Notes for whoever picks it up next**: `Payment: not paid yet`, with the invoice number, amount and currency, the date sent and the due date; change it to `paid` with the date when the money arrives.
 
 ## Before handing an email to the writer
 

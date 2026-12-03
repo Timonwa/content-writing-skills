@@ -23,7 +23,7 @@ Every email follows its template in [references/emails.md](references/emails.md)
 Read the publication's `profile.md` and `writing-guide.md` before preparing anything:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask the writer for them.
 
 The guide's policies on sources come first — whether anonymous sources are used, whether a source may see a draft, how people are named and how quotes are edited — and win wherever they differ from this skill. Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
@@ -44,7 +44,7 @@ Read the answers from the topic's `brief.md` and the publication's `writing-guid
 
 ## Where the notes go
 
-Each interview gets one notes file in the topic's `interviews/` folder, named `<yyyy-mm-dd>-<name>.md` (`interviews/2026-12-03-ada-okafor.md`). In a chat app, name it `<topic folder>--interview-<yyyy-mm-dd>-<name>.md` and hand back only that file.
+Each interview gets one notes file in the topic's `interviews/` folder, named `<yyyy-mm-dd>-<name>.md` (`interviews/2026-12-03-ada-okafor.md`). In an AI chat app, name it `<topic folder>--interview-<yyyy-mm-dd>-<name>.md` and hand back only that file.
 
 Filling notes doesn't claim the topic: it edits no format file, so it runs even while someone holds the topic and never sets **Held by**. Drafting a Q&A article or a case study into a format file — usually `blog.md` — claims it as the brief says.
 

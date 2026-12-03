@@ -1,17 +1,16 @@
 ---
 name: ai-check
 description: >-
-  Manually invoked. Checks whether writing (a topic's blog post, newsletter issue or social posts, any piece published under a person's name) reads as machine-written, and reports the specific tells rather than a verdict: citations that don't hold, em-dash frequency and pattern, blacklisted vocabulary and phrases, the structural tells (uniform section lengths, lists of exactly three, summaries that restate, closers that congratulate), hollow claims, and rhythm. Returns a rewrite for each flagged passage, then asks which to apply.
+  A command. Checks whether writing (a topic's blog post, newsletter issue or social posts, any piece published under a person's name) reads as machine-written, and reports the specific tells rather than a verdict: citations that don't hold, em-dash frequency and pattern, blacklisted vocabulary and phrases, the structural tells (uniform section lengths, lists of exactly three, summaries that restate, closers that congratulate), hollow claims, and rhythm. Returns a rewrite for each flagged passage, then asks which to apply.
 argument-hint: '[path] [--fix]'
 disallowed-tools: Edit, NotebookEdit
-disable-model-invocation: true
 ---
 
 # AI check
 
-**Run this only when the user asks for it by name. It reports first, and edits nothing until the user picks findings to fix (`--fix`).**
+**The user usually runs this by name, and an agent can run it too when the work needs this check. It reports first, and edits nothing until the user picks findings to fix (`--fix`).**
 
-A **manually-invoked sweep for the fingerprints of machine-written prose**, on anything published under a person's name.
+A **sweep for the fingerprints of machine-written prose**, on anything published under a person's name.
 
 **It reports tells, not a verdict.** No one can determine whether text was generated, and claiming to is both wrong and harmful — human writers use em dashes, and careful AI-assisted drafts carry none of these markers. What this command does is find the specific patterns that make prose read as generated, each with its location and a rewrite. Whether the draft then gets changed is the author's call.
 
@@ -22,14 +21,14 @@ These patterns matter for a reason beyond provenance: nearly all of them are pad
 Before applying this skill, find the guide the writing answers to and read it — the publication's `profile.md` and `writing-guide.md`:
 
 - **In a codebase:** what the project's `AGENTS.md` names (a publication's folder), or, for a guide kept outside the repo, what the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for before checking it, and offer to build a guide with `style-guide`.
-- When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project.
+- When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project.
 
 ## Ask first
 
@@ -96,9 +95,9 @@ Read the answers from the request, the arguments, the topic's `brief.md` and the
 
 ### Report
 
-Write the report from the template in [references/output-format.md](references/output-format.md), every field filled or left blank, never removed, and summarise the findings in chat:
+Write the report from the template in [references/output-format.md](references/output-format.md), every field filled, or marked Not applicable where it doesn't apply, never removed, and summarise the findings in chat:
 
-- **Content:** the topic's `reports/ai-check.md`, one report covering every format file checked. In a chat app, hand it back as `<topic folder>--ai-check.md`.
+- **Content:** the topic's `reports/ai-check.md`, one report covering every format file checked. In an AI chat app, hand it back as `<topic folder>--ai-check.md`.
 
 ## Re-running it
 

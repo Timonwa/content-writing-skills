@@ -20,7 +20,7 @@ A publication — a blog, a newsletter, or both under one name — answers to th
 Building the guide starts by finding what already exists: the publication's `writing-guide.md`, `profile.md`, `brand.md` and anything in its `sources/` and `examples/`:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 The voice, terminology and reader the guide records come from the owner, the existing guide and the published work, never from this skill.
@@ -28,7 +28,7 @@ The voice, terminology and reader the guide records come from the owner, the exi
 - Where an existing guide or source settles something, the new guide keeps it and says where it came from.
 - Where nothing exists, start by asking who the reader is and what the publication is for.
 
-Saving the guide: in a codebase, write the files to the publication's folder; in a chat app, give the user the files to add to the project. Never write inside the installed skills' folder.
+Saving the guide: in a codebase, write the files to the publication's folder; in an AI chat app, give the user the files to add to the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -55,7 +55,7 @@ Read the answers from the publication's existing files, its `sources/`, its publ
 4. **Interview the owner for the rest**, and always for the profile — a writing guide rarely says who the readers are, who the publication is not for, or what success looks like.
 5. **Collect the look.** Ask for an existing brand guide, the logo files, the colours and fonts, and three or four past covers; they go in `examples/`, and `brand.md` records the rules. Where nothing exists, read the colours and fonts off past covers or the site and leave each one blank until the owner confirms it. A brand guide covers the logo and its use, the colour palette, typography and imagery ([Bynder](https://www.bynder.com/en/glossary/brand-guidelines-definition/)); `brand.md` keeps the parts a publication's covers, images and charts need.
 
-**A blank field is a valid answer.** A skill that meets a blank field asks, then writes the answer back. A plausible guess becomes a house rule nobody agreed to.
+**A blank field is a valid answer.** A skill that meets a blank field asks, then writes the answer back. A field answered with nothing — no interviews, no partner, no logo — says None or Not applicable instead of staying blank, because a blank reads as not answered yet. A plausible guess becomes a house rule nobody agreed to.
 
 **Where a source and the published pieces disagree**, record both and flag the conflict. Only the owner knows which is right now — guides drift ahead of practice, and practice drifts away from guides.
 
@@ -167,12 +167,12 @@ publications/
 - **File names are fixed.** `blog.md`, `newsletter.md`, `social.md`, `copies.md`: adding a format adds its file, and nothing is renamed. The folder is `<yyyy-mm>-<slug>`, the month of the first publish date (or the month it's briefed, with no date yet), one level deep, never `yyyy/mm/slug`.
 - **`brief.md` says who holds the topic.** Before working on one, read it: if Held by names someone else and the status isn't `paused`, leave it and say so. On starting, set Held by and the date; on stopping, set the status and clear Held by. Resuming starts with `brief.md`, then the format files and `sources.md`. Only a skill that edits the format files claims: a read-only check that writes only its own report (a review, an AI check, a style check, an SEO check, a performance review) runs while someone holds the topic, never sets Held by, and writes only its own file in `reports/`.
 - **Ask-first answers go in the brief**, in the field they belong to — the "What this topic becomes" table or a row of "The brief"; an answer with no field goes under "Notes for whoever picks it up next".
-- **Status** is one of `idea` · `briefed` · `drafting` · `in review` · `scheduled` · `published` · `paused` · `retired`. Each format in the brief has its own; the topic's is the overall one, `published` once every listed format is.
+- **Status** is one of `idea` · `briefed` · `drafting` · `in review` · `scheduled` · `published` · `done` · `paused` · `retired`. Each format in the brief has its own; the topic's is the overall one, `published` once every listed format is, or `done` once every one is. `done` is for writing for someone else: the outlet has approved the work, publishing it is theirs, and payment is tracked in the brief until it's paid.
 - **`calendar.md` is the editorial calendar and the one shared file** — one line per topic: first publish date · topic folder · formats · status · held by · series · link, under **Coming up** (dated, soonest first), **Ideas** (undated, newest first) and **Published** (newest first). Change only your topic's line; never rewrite the file. A topic's other dates live in its brief.
 - **`media-kit.md` is what a sponsor email cites** — who reads the publication, its numbers with the date each was measured and where it came from, and where a sponsor can appear; `pitching` reads it and links it. `brand.md` is logos and colours; `media-kit.md` never repeats the brand.
 - **`series/<series-slug>/brief.md` plans a series** — its name, reader, what it covers and leaves out, cadence, and one row per part. Material every part shares sits beside it in the series folder. Each part is its own topic whose brief names the series and the part.
 
-In a chat app, a project's files can't hold folders, so a topic's files are named `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`). The publication's own files keep their names — `profile.md`, `writing-guide.md`, `brand.md`, `media-kit.md`, `calendar.md`, a series' files as `series-<series-slug>--<file>`, and the sources, sample covers and logo files beside them — and for `calendar.md` the agent hands back only the line to add or change.
+In an AI chat app, a project's files can't hold folders, so a topic's files are named `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`). The publication's own files keep their names — `profile.md`, `writing-guide.md`, `brand.md`, `media-kit.md`, `calendar.md`, a series' files as `series-<series-slug>--<file>`, and the sources, sample covers and logo files beside them — and for `calendar.md` the agent hands back only the line to add or change.
 
 Start from the blanks in [references/publication-template/](references/publication-template/) — [calendar.md](references/publication-template/calendar.md), [media-kit.md](references/publication-template/media-kit.md), a series from [series/\_template/](references/publication-template/series/_template/), a topic from [topics/\_template/](references/publication-template/topics/_template/) — and fill copies, never the templates themselves. A field not yet known stays in the file, blank; it's never removed.
 
@@ -189,6 +189,7 @@ Start from the blanks in [references/publication-template/](references/publicati
 
 ## Boundaries
 
+- **Reports belong to their commands:** a review of a finished piece is `/content-review` and a check for machine-written patterns is `/ai-check`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **The rules every piece obeys by default** → `writing-standards`. A guide records only where it departs from them, or what they don't cover.
 - **Applying the guide to a draft** → `editing-standards`; **bringing an old piece up to the current guide** → `content-refresh`.
 - **The pieces that consume it** → `article-standards`, `newsletter-standards`.

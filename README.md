@@ -26,7 +26,7 @@ For documentation — developer docs, help-centre articles, API references, READ
 
 ## How the skills work
 
-- Your agent picks a skill when your request matches it, so you don't have to name it. Commands run only when you call them.
+- Your agent picks a skill when your request matches it, so you don't have to name it. Commands are the checks and reports you run by name. Your agent can also run one when a task needs it.
 - A skill reads your publication's guide first, then asks only what's still missing.
 - Every file it writes — a brief, a post, a report — follows a fixed template, so each run looks the same.
 - It never invents a fact, figure or quote. A gap stays marked until you fill it.
@@ -90,7 +90,7 @@ publications/
 - For a folder outside the repo, add the same line to your agent's personal instructions file.
 - If nothing names a folder, the skills look for `publications/`, then ask.
 
-**In a chat app:**
+**In an AI chat app:**
 
 - Make one project per publication. Add its files, your logo, sample covers and any style guide you already have.
 - Chat-app projects can't hold folders, so a topic's files are named `<topic folder>--<file>`, such as `2026-12-sourdough-starter--blog.md`.

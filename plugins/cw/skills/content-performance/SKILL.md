@@ -1,14 +1,13 @@
 ---
 name: content-performance
 description: >-
-  Manually invoked. Turns an exported analytics file (search, web analytics, AI-answer reports or email) into a ranked list of content fixes — titles to rewrite where impressions are high but clicks are not, pages decaying in rank, queries you rank for with no page, orphaned or thin pages, internal links worth adding, and AI-assistant referrals where the export shows them. Works from whatever columns the export actually has. Reports only; never edits a page.
+  A command. Turns an exported analytics file (search, web analytics, AI-answer reports or email) into a ranked list of content fixes — titles to rewrite where impressions are high but clicks are not, pages decaying in rank, queries you rank for with no page, orphaned or thin pages, internal links worth adding, and AI-assistant referrals where the export shows them. Works from whatever columns the export actually has. Reports only; never edits a page.
 argument-hint: "[path to export(s)] [site URL]"
-disable-model-invocation: true
 ---
 
 # Content performance
 
-**Run this only when the user asks for it by name.**
+**The user usually runs this by name, and an agent can run it too when the work needs this check.**
 
 Turn exported analytics into a ranked list of what to fix. **This reads data and reports; it never edits a page or invents a number.**
 
@@ -22,7 +21,7 @@ Turn exported analytics into a ranked list of what to fix. **This reads data and
 Before analysing anything, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 What the publication is for and what success looks like come from that profile, never from this skill.
@@ -31,7 +30,7 @@ What the publication is for and what success looks like come from that profile, 
 - Where there's no profile, ask who the reader is and what the publication is for, and offer to build one with `style-guide`.
 - Where success is blank, ask before producing a ranked list, record the answer in the report, and offer to add it to `profile.md`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 Traffic is rarely the goal; it's a proxy for one. A publication that exists to sell a cookbook is failing at 100,000 readers who never buy it and succeeding at 500 who do. One that exists to attract work is measured in enquiries. One that exists because its author likes writing has no performance problem at all, and an honest report says so rather than inventing one.
 
@@ -81,6 +80,8 @@ Work through whichever the data supports, with thresholds stated so a re-run rea
 
 - **"Low CTR"** means below the site's own median CTR for pages at the same position. An outside curve helps as a sanity check: around 26% for position 1 in one 2025 study, lower again when an AI Overview shows ([Advanced Web Ranking](https://www.advancedwebranking.com/seo/organic-ctr)).
 - **"Real impressions"** means past a minimum count the report states up front and applies to every finding (common practice), so one-off queries don't drive rewrites.
+- **A page's age.** Don't judge a page in its first four weeks; positions take about three months to settle. A refreshed page compares the 28 days after the refresh with the 28 days before (common practice).
+- **Against the brief's keywords.** Where a page's topic brief records keywords in its **Search query** field, report the primary's and each secondary's impressions and position, and list the queries the page gets that the brief doesn't name: candidates for a heading, an FAQ question or the brief.
 - **"A long window"** for thin pages is 6–12 months, and any decay claim compares a period with the same period a year earlier, so seasonality isn't read as decline (common practice).
 
 | Finding                     | The signal                                                    | The fix                                                           |
@@ -114,7 +115,7 @@ Where the export carries none of these, say the question can't be answered from 
 
 - **Tie each page to its topic folder** — the topic whose `blog.md` has that `published_url`, or whose line in `calendar.md` links it — so a refresh or a rewrite starts in the right folder.
 
-Write the report to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (ask before overwriting) in the template in [references/output-format.md](references/output-format.md), and summarise the top findings in the chat. In a chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`.
+Write the report to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (ask before overwriting) in the template in [references/output-format.md](references/output-format.md), and summarise the top findings in the chat. In an AI chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`.
 
 ## Never
 

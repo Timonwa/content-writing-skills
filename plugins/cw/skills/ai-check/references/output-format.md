@@ -2,10 +2,10 @@
 
 Write one report per topic, creating the folder if it doesn't exist, and summarise the findings in chat. Tell the user the path when you're done.
 
-- **Content:** the topic's `reports/ai-check.md` (`topics/<yyyy-mm>-<slug>/reports/ai-check.md`), one report covering every format file checked. In a chat app, hand it back as `<topic folder>--ai-check.md`.
+- **Content:** the topic's `reports/ai-check.md` (`topics/<yyyy-mm>-<slug>/reports/ai-check.md`), one report covering every format file checked. In an AI chat app, hand it back as `<topic folder>--ai-check.md`.
 - **Pasted text** with no file or topic behind it: report in chat only, in the same shape.
 
-Every field below is always present; a value that doesn't apply is left blank, never removed. Locations name the file and the section or paragraph (`newsletter.md`, para 3; `social.md`, LinkedIn post), so a report covering several format files is unambiguous.
+Every field below is always present; a value that doesn't apply says Not applicable, never left blank or removed. Locations name the file and the section or paragraph (`newsletter.md`, para 3; `social.md`, LinkedIn post), so a report covering several format files is unambiguous.
 
 ```markdown
 # AI check — <topic>

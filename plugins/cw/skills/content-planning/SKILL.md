@@ -13,7 +13,7 @@ A plan decides which topics get written, what each becomes, in what order, and w
 Before planning, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — piece types, cadence, the topics it never covers — the guide wins.
 - Where there's no guide, ask who the reader is and what the publication is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -116,9 +116,9 @@ Balance what the plan asks of readers and of the writer:
 - 2026-12-04 · 2026-12-sourdough-starter · blog, newsletter, social · briefed · — · series: bread-basics (1) · [topics/2026-12-sourdough-starter](topics/2026-12-sourdough-starter/)
 ```
 
-An idea not yet briefed is a line too, with status `idea`, where it came from and its score, and no folder until it's briefed. Status is one of `idea`, `briefed`, `drafting`, `in review`, `scheduled`, `published`, `paused`, `retired`.
+An idea not yet briefed is a line too, with status `idea`, where it came from and its score, and no folder until it's briefed. Status is one of `idea`, `briefed`, `drafting`, `in review`, `scheduled`, `published`, `done`, `paused`, `retired`. `done` is for writing for someone else: the outlet has approved the work, publishing it is theirs, and payment is tracked in the brief until it's paid.
 
-Lines sit in three sections, the usual order for an editorial calendar: **Coming up** — topics with a publish date, soonest first; **Ideas** — no date yet, newest first; **Published** — published or retired, newest first. A new line goes in its place in its section, and a line moves when its topic gets a date or goes live. A topic's other dates, one per format, live in its brief.
+Lines sit in three sections, the usual order for an editorial calendar: **Coming up** — topics with a publish date, soonest first; **Ideas** — no date yet, newest first; **Published** — published, done or retired, newest first. A new line goes in its place in its section, and a line moves when its topic gets a date or goes live. A topic's other dates, one per format, live in its brief.
 
 `calendar.md` is the one file every topic shares: change only your topic's line, never rewrite the file. Never write it inside the installed skills' folder — an update replaces those files and the calendar goes with them.
 
@@ -131,8 +131,8 @@ The folder holds only the files for the formats its brief lists — `blog.md`, `
 The folder starts with `brief.md`:
 
 - **At the top** — Status, Held by (who, or which agent, and since when), Kind, and Series (name and part, or blank).
-- **What this topic becomes** — one row per format: its file, where it goes (for cross-posts, each platform with full copy or opening excerpt), its publish date, its own status, and its link once live. The topic's status is the overall one, `published` once every row is.
-- **The brief** (standard editorial practice) — the reader and the question in their words; the search query and the kind of page that ranks for it; the angle; an outline, the sources to check (`content-research`) and the people to interview (`interviews`); the one action; the internal links in and out, including the cluster it belongs to.
+- **What this topic becomes** — one row per format: its file, where it goes (for cross-posts, each platform with full copy or opening excerpt), its publish date, its own status, and its link once live. The topic's status is the overall one, `published` once every row is, or `done` once every row is for writing for someone else.
+- **The brief** (standard editorial practice) — the reader and the question in their words; the keywords — one primary, a few secondary and related ones — and the kind of page that ranks for the primary; the angle; an outline, the sources to check (`content-research`) and the people to interview (`interviews`); the one action; the internal links in and out, including the cluster it belongs to.
 
 ## Claiming and pausing a topic
 
@@ -143,7 +143,7 @@ The folder starts with `brief.md`:
 - **Read-only checks don't claim.** A review, an AI check, a style check, an SEO check or a performance review that writes only its own file in `reports/` runs while someone holds the topic and never sets Held by; only a skill that edits the format files claims.
 - **Starting another topic** never touches the paused one's folder — the new topic gets its own folder and its own line.
 
-In a chat app, a project's files can't hold folders: name a topic's files `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`), keep the publication's own files — `profile.md`, `writing-guide.md`, `calendar.md` — under their names, name a series' files `series-<series-slug>--<file>` (`series-bread-basics--brief.md`), and hand back only that topic's files and, for `calendar.md`, only the line to add or change.
+In an AI chat app, a project's files can't hold folders: name a topic's files `<topic folder>--<file>` (`2026-12-sourdough-starter--brief.md`), keep the publication's own files — `profile.md`, `writing-guide.md`, `calendar.md` — under their names, name a series' files `series-<series-slug>--<file>` (`series-bread-basics--brief.md`), and hand back only that topic's files and, for `calendar.md`, only the line to add or change.
 
 ## Review the plan
 
@@ -163,10 +163,11 @@ In a chat app, a project's files can't hold folders: name a topic's files `<topi
 - [ ] `calendar.md` has one line per topic, in its section and order, and no other topic's line was rewritten.
 - [ ] Each briefed topic has its own folder with `brief.md` — status and who holds it at the top, and a row with a date and destination for every format it becomes.
 - [ ] Only what the profile and the brief didn't already answer was asked, and the answers are in the brief.
-- [ ] In a chat app, only the topic's files and its `calendar.md` line are handed back.
+- [ ] In an AI chat app, only the topic's files and its `calendar.md` line are handed back.
 
 ## Boundaries
 
+- **Reports belong to their commands:** a report on how published pieces performed is `/content-performance`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **Writing the piece** → `article-standards`; the newsletter issue → `newsletter-standards`.
 - **Researching a piece's facts** → `content-research`.
 - **Interviewing anyone for a piece** → `interviews`.

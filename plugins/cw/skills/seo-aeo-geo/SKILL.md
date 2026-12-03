@@ -13,7 +13,7 @@ Make a piece easy to find, easy to choose from a results page, and worth quoting
 Before applying this skill, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — title case, slug style, how dates are shown — the guide wins. Its lengths for the title and description follow the targets below.
 - Where there's no guide, ask who the reader is and what the piece is for before writing anything, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -30,16 +30,17 @@ Read the answers from the topic's `brief.md` (its **Reader** and **Search query*
 1. **Which topic folder, and which piece?** The folder name under `topics/`; the blog post (`blog.md`) · the newsletter issue's web version (`newsletter.md`).
 2. **Check only, or check and fix?** report only — writes `reports/seo.md` · fix too — edits the format file after you choose the findings. Default: report only.
 3. **What question does the piece answer, in the reader's words?** Short answer. Default: the brief's Reader.
-4. **What search query is it for, and what kind of page ranks for it?** a step-by-step guide · a comparison · an explainer · a list · a product page. Default: the brief's Search query.
+4. **What keywords is it for, and what kind of page ranks for the primary one?** The primary, the secondary and the related keywords; a step-by-step guide · a comparison · an explainer · a list · a product page. Default: the brief's Search query.
 5. **Does the site add its name to the title in search results?** yes, after a separator (which) · no · not sure.
 
 ## The topic folder
 
-A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder; its formats are listed in its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), each in its own file. In a chat app, its files are named `<topic folder>--<file>`.
+A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder; its formats are listed in its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), each in its own file. In an AI chat app, its files are named `<topic folder>--<file>`.
 
 - **A check only reads.** It runs even while someone holds the topic, never sets **Held by** or a status, and writes only its own `reports/seo.md`, by [references/output-format.md](references/output-format.md).
 - **A fix edits the format file**, so it claims: read `brief.md`; if **Held by** names someone else and the status isn't `paused`, leave it and say so. Otherwise set **Held by** and the date, change only the findings chosen, and clear **Held by** when you stop.
 - **The title and description are fields in `blog.md`'s front matter** ([template](../style-guide/references/publication-template/topics/_template/blog.md)), one of each. A newsletter's web version has no such fields; its findings go in the report.
+- **`tags` are the blog's own tags or categories**, the ones the publication files posts under. They aren't search keywords: the reader's search query lives in the brief, and a check reports tags only against the categories the blog actually uses.
 
 ## Write for the reader first
 
@@ -55,6 +56,7 @@ A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder; its for
 - **Start from a real question** the publication's readers ask — from comments, replies, support threads, search queries the site already gets, and the results page for that question. One piece answers one main question well; related questions become sections or their own pieces.
 - **Use the reader's words.** A beginner and an expert search the same thing differently ("cheese board" versus "charcuterie") ([Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)). Use the words the profile's reader would type, and the terms the field uses where the reader knows them.
 - **Match the intent the results show.** If the results for the question are step-by-step guides, a think-piece won't serve that reader; if they're comparisons, a single-product review won't. Write the piece the searcher wanted, or target a different question.
+- **Record the keywords in the brief.** One primary (the main question as people search it), a few secondary (other phrasings and the main sub-questions) and related ones (questions it answers in passing), in the brief's **Search query** field, each with where it came from. The primary goes in the title, the opening, at least one H2 and the description; the rest where they read naturally. Unrecorded keywords leave a later performance check nothing to measure against.
 - **No variant pages.** Don't publish near-duplicate pieces for every phrasing of a question; Google treats content made for query variations "primarily to manipulate rankings" as scaled content abuse ([Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
 - **No keyword stuffing.** Repeating the same words, even in variations, tires readers and is against Google's spam policies ([Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)).
 

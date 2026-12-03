@@ -4,7 +4,7 @@
 
 One guide covers every channel. A blog post and a newsletter issue from the same publication should read as one person — only logistics differ, and those live in the profile.
 
-Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing.
+Fill in what you know. Leave anything not known blank; a skill asks about a blank field rather than guessing. When the answer is that there's nothing, write it (None, or Not applicable), so a blank always means not answered yet.
 
 **If you already have a guide of your own**, put it in `sources/` and fill this in from it rather than replacing it. Where your guide fixes exact wording, copy the wording; where it's silent, leave the field blank.
 
@@ -107,12 +107,14 @@ Length is a range per type (a how-to, an essay, an issue), so a piece that runs 
 
 _Delete this section if the publication doesn't publish code._
 
-| Field              | Your answer                                                    |
-| ------------------ | -------------------------------------------------------------- |
-| Languages          |                                                                |
-| Comment style      |                                                                |
-| Placeholders       | _how a value the reader replaces is marked, e.g. `PROJECT_ID`_ |
-| How much per block | _whole files · incremental_                                    |
+| Field              | Your answer                                                                                     |
+| ------------------ | ----------------------------------------------------------------------------------------------- |
+| Languages          |                                                                                                 |
+| Comment style      |                                                                                                 |
+| Placeholders       | _how a value the reader replaces is marked, e.g. `PROJECT_ID`_                                  |
+| How much per block | _whole files · incremental_                                                                     |
+| File path          | _whether each block's first line is a comment with its file's path, e.g. `// src/app/page.tsx`_ |
+| Block length       | _the most lines in one block, e.g. 25–30, keeping a function whole_                             |
 
 ## Closing and asks
 

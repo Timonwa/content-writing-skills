@@ -13,7 +13,7 @@ In a lot of content the image isn't support for the text — it's part of what t
 Before applying this skill, find the publication's `profile.md`, `writing-guide.md` and `brand.md`, and the samples in its `examples/`, and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Its image policy — credits, photo rights, AI-generated images — comes from the writing guide, and its colours, fonts, image style and chart style from `brand.md`, never from this skill.
@@ -22,7 +22,7 @@ Its image policy — credits, photo rights, AI-generated images — comes from t
 - Where there's no `brand.md`, use the defaults below and offer to record the choices in one with `style-guide`.
 - Where there's no guide at all, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -115,7 +115,7 @@ A newsletter's images arrive in mail clients, not a browser you control:
 
 ## Where the files go
 
-Save every image, diagram source and chart's data in the topic's `images/` folder (`topics/<yyyy-mm>-<slug>/images/`), named for what each shows (`fee-comparison-chart.png`, not `image3.png`), and add a chart's data source to `sources.md`. In a chat app, hand them back named `<topic folder>--<file>`. Saving into `images/` needs no claim. Placing an image in a format file or filling its cover fields edits that file, so read `brief.md` first: if "Held by" names someone else and the status isn't `paused`, leave it and say so; otherwise set Held by and the date, and clear it when you stop.
+Save every image, diagram source and chart's data in the topic's `images/` folder (`topics/<yyyy-mm>-<slug>/images/`), named for what each shows (`fee-comparison-chart.png`, not `image3.png`), and add a chart's data source to `sources.md`. In an AI chat app, hand them back named `<topic folder>--<file>`. Saving into `images/` needs no claim. Placing an image in a format file or filling its cover fields edits that file, so read `brief.md` first: if "Held by" names someone else and the status isn't `paused`, leave it and say so; otherwise set Held by and the date, and clear it when you stop.
 
 **When an image is the cover** — the photo of the finished dish at the top of the post — set `cover_image` to its path in `images/` (or its hosted URL) and `cover_alt` to its alt text, in the front matter of `blog.md` and `newsletter.md`, whichever the brief lists ([templates](../style-guide/references/publication-template/topics/_template/)). Every other image goes in the body with its alt text beside it.
 
@@ -135,6 +135,7 @@ A worked example — deciding, fixing, crediting and describing every visual in 
 
 ## Boundaries
 
+- **Reports belong to their commands:** a review of a finished piece is `/content-review`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **Designing a cover image and the cards a link shows when it's shared** → `cover-images`.
 - **Code is never an image** — code in a piece follows `code-samples`.
 - **Whether the piece needs a visual at all, and where it sits** → `article-standards` and `newsletter-standards`.

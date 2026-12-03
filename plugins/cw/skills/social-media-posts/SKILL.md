@@ -13,7 +13,7 @@ Write social posts in the voice of the account that posts them — a person, a p
 Before writing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 The audience, the one action, what must be disclosed, the voice, and the guide's **Social** section — the accounts and whose each is, "I" or "we", the tone on each platform, emoji, hashtags and mentions — come from that guide, never from this skill.
@@ -22,7 +22,7 @@ The audience, the one action, what must be disclosed, the voice, and the guide's
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 - Where a field is blank, ask and record the answer in the guide.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 **The voice stays the same; the tone moves with the platform.** The account sounds like itself everywhere, and the guide's Social section says how its tone shifts on each platform — relaxed on one, more formal on another. Where the section is missing, ask the writer for the tone on each platform in play and record it there. A personal account writes as "I", a publication's or company's as "we", unless the guide says otherwise.
 
@@ -42,7 +42,7 @@ Read the answers from the topic's `brief.md` (its **Social posts** row above all
 
 ## Work in the topic folder
 
-Each topic has its own folder in the publication's `topics/` (`topics/2026-12-sourdough-starter/`), made when it's briefed (`content-planning`). The posts go in its `social.md`; in a chat app, `<topic folder>--social.md`.
+Each topic has its own folder in the publication's `topics/` (`topics/2026-12-sourdough-starter/`), made when it's briefed (`content-planning`). The posts go in its `social.md`; in an AI chat app, `<topic folder>--social.md`.
 
 - **Claim it before writing.** Read `brief.md`: if **Held by** names someone else and the status isn't `paused`, leave it and say so. Otherwise set **Held by** and the date, the Social posts row's status to `drafting`, and the topic's line in the publication's `calendar.md` to match — that line only. When stopping, set the status (`in review`, `scheduled` once every post has a date, or `paused`) and clear **Held by**.
 - **Write only `social.md`.** Where the brief has no Social posts row, say so and ask whether to add one.
@@ -151,6 +151,7 @@ Write the set to the topic's `social.md`, then summarise it in chat. Never post,
 
 ## Boundaries
 
+- **Reports belong to their commands:** a report on how published pieces performed is `/content-performance`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **The piece being promoted** → `article-standards`. This writes the posts, not the post.
 - **Voice and audience** → the publication's `writing-guide.md` and `profile.md`.
 - **A periodic issue covering several pieces** → `newsletter-standards`.

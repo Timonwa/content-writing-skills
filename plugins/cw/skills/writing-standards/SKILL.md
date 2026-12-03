@@ -13,14 +13,14 @@ The discipline every piece of writing shares, whatever it is: a blog post, an es
 Before applying this skill, find the guide the writing answers to and read it — the publication's `profile.md` and `writing-guide.md`:
 
 - **In a codebase:** what the project's `AGENTS.md` names (a publication's folder), or, for a guide kept outside the repo, what the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
 
 - Where the guide settles something this skill also covers, the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build a guide with `style-guide`.
-- When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project.
+- When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project.
 - **Also apply the publication's writing guide and the content-writing skills.**
 
 ## Ask first
@@ -86,6 +86,7 @@ Read the answers from the request, the guide, the publication's `profile.md` and
 
 ## Boundaries
 
+- **Reports belong to their commands:** a check for machine-written patterns is `/ai-check` and a review of a finished piece is `/content-review`. This skill never writes a report or runs a check itself. Run the command, which writes its report from its own template.
 - **Documentation** — the four documentation types, the documentation voice, procedures, accessible docs pages → `docs-standards` in [technical-writing-skills](https://github.com/Timonwa/technical-writing-skills).
 - **The guide this skill defers to** — a publication's writing guide → `style-guide`.
 - **Getting facts out of an expert or a source** → `interviews`.

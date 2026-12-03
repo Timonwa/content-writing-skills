@@ -1,6 +1,6 @@
 # Review output format
 
-Write to the topic's `reports/review.md` (`topics/<yyyy-mm>-<slug>/reports/review.md`), creating the folder if it doesn't exist, and summarise the findings in chat. In a chat app, hand it back as `<topic folder>--review.md`. Tell the user the path when you're done.
+Write to the topic's `reports/review.md` (`topics/<yyyy-mm>-<slug>/reports/review.md`), creating the folder if it doesn't exist, and summarise the findings in chat. In an AI chat app, hand it back as `<topic folder>--review.md`. Tell the user the path when you're done.
 
 Every field in the header is always present; one that doesn't apply says so rather than being removed.
 

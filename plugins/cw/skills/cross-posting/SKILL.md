@@ -13,7 +13,7 @@ A copy of a piece on another site reaches that site's readers, and competes with
 Before cross-posting, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -21,7 +21,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers — which platforms the publication uses, how the "originally published" line reads, whether each platform gets a full copy or the opening excerpt — the guide wins.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 ## Ask first
 
@@ -36,7 +36,7 @@ Read the answers from the topic's `brief.md` (its **Cross-posts** row above all)
 
 ## Work in the topic folder
 
-Each topic has its own folder in the publication's `topics/` (`topics/2026-12-lisbon-on-a-budget/`), made when it's briefed (`content-planning`). Copies are recorded in its `copies.md`; in a chat app, `<topic folder>--copies.md`.
+Each topic has its own folder in the publication's `topics/` (`topics/2026-12-lisbon-on-a-budget/`), made when it's briefed (`content-planning`). Copies are recorded in its `copies.md`; in an AI chat app, `<topic folder>--copies.md`.
 
 - **Claim it before writing.** Read `brief.md`: if **Held by** names someone else and the status isn't `paused`, leave it and say so. Otherwise set **Held by** and the date, the Cross-posts row's status to `drafting`, and the topic's line in the publication's `calendar.md` to match — that line only. When stopping, set the status and clear **Held by**.
 - **Write only `copies.md`.** A full copy is `blog.md` itself, never rewritten into `copies.md`; where the brief has no Cross-posts row, say so and ask whether to add one.

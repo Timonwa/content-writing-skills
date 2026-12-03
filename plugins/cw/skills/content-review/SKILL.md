@@ -1,24 +1,23 @@
 ---
 name: content-review
 description: >-
-  Manually invoked. Editorial review of one piece of content — a blog post, article, tutorial, essay, feature or newsletter issue — down the five levels of edit, against the publication's writing guide and profile: the right piece, facts, quotes, code, credit, fairness and disclosure, the line in the author's voice, consistency, and the preview. Returns numbered findings with proposed replacements, questions for the author, and what was verified. Use on "review my article", "is this post ready to publish".
+  A command. Editorial review of one piece of content — a blog post, article, tutorial, essay, feature or newsletter issue — down the five levels of edit, against the publication's writing guide and profile: the right piece, facts, quotes, code, credit, fairness and disclosure, the line in the author's voice, consistency, and the preview. Returns numbered findings with proposed replacements, questions for the author, and what was verified. Use on "review my article", "is this post ready to publish".
 argument-hint: '[path] [--fix]'
 disallowed-tools: Edit, NotebookEdit
-disable-model-invocation: true
 ---
 
 # Review
 
-**Run this only when the user asks for it by name. It reports first, and edits nothing until the user picks findings to fix (`--fix`).**
+**The user usually runs this by name, and an agent can run it too when the work needs this check. It reports first, and edits nothing until the user picks findings to fix (`--fix`).**
 
-A **manually-invoked editorial review** of one piece of content — an article, a blog post, a tutorial, an essay, a feature, a newsletter issue. It goes deep on one thing: is this piece doing its job for the publication's reader, is it true and fair, and can a reader follow it?
+An **editorial review** of one piece of content — an article, a blog post, a tutorial, an essay, a feature, a newsletter issue. It goes deep on one thing: is this piece doing its job for the publication's reader, is it true and fair, and can a reader follow it?
 
 ## Voice and audience come from the writing's own guide
 
 Before reviewing, find the publication's `profile.md` and `writing-guide.md` and read them:
 
 - **In a codebase:** the folder the project's `AGENTS.md` names, or, for a guide kept outside the repo, the folder the user's personal agent instructions name; otherwise the project's `publications/` folder.
-- **In a chat app:** the project's files, or files attached to the conversation.
+- **In an AI chat app:** the project's files, or files attached to the conversation.
 - **Otherwise:** ask for them.
 
 Voice, person, tone, terminology, formatting choices and who the reader is come from that guide, never from this skill.
@@ -26,7 +25,7 @@ Voice, person, tone, terminology, formatting choices and who the reader is come 
 - Where the guide settles something this skill also covers, the guide wins. A first-person story, a joke, an aside or a fragment used for rhythm isn't a finding when the guide's voice allows it.
 - Where there's no guide, ask who the reader is and what the piece is for, and offer to build one with `style-guide`.
 
-When a guide changes: in a codebase, save the file where it was found; in a chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
+When a guide changes: in a codebase, save the file where it was found; in an AI chat app, give the user the updated file to replace in the project. Never write inside the installed skills' folder.
 
 The editing craft is `editing-standards`; the universal writing rules are `writing-standards`; the piece's shape comes from `article-standards` or `newsletter-standards`.
 
@@ -44,7 +43,7 @@ Read the answers from the topic's `brief.md`, then `profile.md`'s Defaults, then
 
 ## The topic folder
 
-A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder; the formats it becomes are listed in its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), each in its own file. In a chat app, its files are named `<topic folder>--<file>`.
+A topic lives in `topics/<yyyy-mm>-<slug>/` in the publication's folder; the formats it becomes are listed in its `brief.md` ([template](../style-guide/references/publication-template/topics/_template/brief.md)), each in its own file. In an AI chat app, its files are named `<topic folder>--<file>`.
 
 - **A review only reads.** It runs even while someone holds the topic, never sets Held by or a status, and writes only its own `reports/review.md`.
 - **Check every claim against `sources.md`**: each one in the format files has a row under Claims, its source under Sources supports it, and none the piece keeps is `unverified`. Check quotes against the notes in `interviews/`.

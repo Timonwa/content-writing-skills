@@ -1,6 +1,6 @@
 # Content performance output format
 
-Write to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (`publications/<publication>/reports/`), creating the folder if it doesn't exist, and ask before overwriting a report with the same date. In a chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`. Tell the user the path when you're done.
+Write to the publication's `reports/content-performance-<yyyy-mm-dd>.md` (`publications/<publication>/reports/`), creating the folder if it doesn't exist, and ask before overwriting a report with the same date. In an AI chat app, hand it back as `content-performance-<yyyy-mm-dd>.md`. Tell the user the path when you're done.
 
 Every field and section is always present. One the data can't support says so and why, rather than being removed, so a reader can tell "nothing found" from "not checked".
 
